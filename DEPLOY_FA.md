@@ -10,15 +10,15 @@
 4. آدرس پیش‌فرض پروژه پس از انتشار:
    `https://mehrdaddjavadi.github.io/atra/`
 
-## اتصال دامنه atrasecurity.ir
+## اتصال دامنه DOMAIN_TO_CONFIRM.ir
 
 قبل از تنظیم DNS، دامنه را در تنظیمات حساب GitHub تأیید کنید:
 
 1. در GitHub به **Profile → Settings → Pages** بروید.
-2. گزینه **Add a domain** را انتخاب و `atrasecurity.ir` را وارد کنید.
+2. گزینه **Add a domain** را انتخاب و `DOMAIN_TO_CONFIRM.ir` را وارد کنید.
 3. رکورد TXT با نام و مقدار دقیقی که GitHub نمایش می‌دهد در پنل DNS دامنه بسازید.
 4. پس از شناسایی رکورد، تأیید دامنه را در GitHub تکمیل کنید و رکورد TXT را حذف نکنید.
-5. سپس در تنظیمات همین مخزن، **Settings → Pages → Custom domain** مقدار `atrasecurity.ir` را ذخیره کنید.
+5. سپس در تنظیمات همین مخزن، **Settings → Pages → Custom domain** مقدار `DOMAIN_TO_CONFIRM.ir` را ذخیره کنید.
 6. در پنل DNS، برای دامنه اصلی (`@`) این چهار رکورد A را تنظیم کنید:
 
    - `185.199.108.153`
@@ -35,6 +35,6 @@
 
 بخش سیاست حریم خصوصی در صفحه اصلی قرار دارد و از طریق نشانی زیر قابل دسترسی است:
 
-`https://atrasecurity.ir/#privacy`
+`https://DOMAIN_TO_CONFIRM.ir/#privacy`
 
 این وب‌سایت فایل‌های HTML، CSS و SVG داخلی دارد و برای نمایش صفحه به CDN، فونت خارجی، اسکریپت تحلیل‌گر یا سرویس تبلیغاتی وابسته نیست.
