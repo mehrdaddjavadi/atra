@@ -1,11 +1,11 @@
 # راهنمای انتشار وب‌سایت آترا
 
 ## فعال‌سازی اولیه Pages
-1. مخزن عمومی \`mehrdaddjavadi/atra\` را باز کنید.
+1. مخزن عمومی `mehrdaddjavadi/atra` را باز کنید.
 2. Settings → Pages را باز کنید.
 3. در Build and deployment، گزینه Deploy from a branch را انتخاب کنید.
-4. Branch را \`main\` و Folder را \`/(root)\` قرار دهید.
-5. Save را بزنید. پس از انتشار، نشانی پروژه \`https://mehrdaddjavadi.github.io/atra/\` خواهد بود.
+4. Branch را `main` و Folder را `/(root)` قرار دهید.
+5. Save را بزنید. پس از انتشار، نشانی پروژه `https://mehrdaddjavadi.github.io/atra/` خواهد بود.
 
 ## دامنه اختصاصی
 فعلاً فایل CNAME عمداً اضافه نشده است. پس از تکمیل ثبت و انتشار DNS:
