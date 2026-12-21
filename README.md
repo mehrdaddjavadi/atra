@@ -3,30 +3,30 @@
 وب‌سایت فارسی و راست‌چین آترا با HTML/CSS/JavaScript ایستا ساخته شده و برای GitHub Pages آماده است.
 
 ## ساختار
-- \`index.html\`: صفحه اصلی و معرفی محصول
-- \`features.html\`: معرفی قابلیت‌های پیاده‌سازی‌شده
-- \`team.html\`: بنیان‌گذاران
-- \`privacy.html\`: سیاست حریم خصوصی
-- \`download.html\`: وضعیت انتشار و دریافت
-- \`contact.html\`: اطلاعات تماس
-- \`assets/brand\`: نشان اصلی و favicon
-- \`assets/fonts\`: فونت‌های محلی Vazirmatn و Inter
-- \`assets/css/site.css\`: طراحی واکنش‌گرا
-- \`assets/js/site.js\`: منوی موبایل و رفتارهای کوچک رابط
+- `index.html`: صفحه اصلی و معرفی محصول
+- `features.html`: معرفی قابلیت‌های پیاده‌سازی‌شده
+- `team.html`: بنیان‌گذاران
+- `privacy.html`: سیاست حریم خصوصی
+- `download.html`: وضعیت انتشار و دریافت
+- `contact.html`: اطلاعات تماس
+- `assets/brand`: نشان اصلی و favicon
+- `assets/fonts`: فونت‌های محلی Vazirmatn و Inter
+- `assets/css/site.css`: طراحی واکنش‌گرا
+- `assets/js/site.js`: منوی موبایل و رفتارهای کوچک رابط
 
 ## انتشار در GitHub Pages
-1. در مخزن \`mehrdaddjavadi/atra\` به Settings → Pages بروید.
+1. در مخزن `mehrdaddjavadi/atra` به Settings → Pages بروید.
 2. گزینه Deploy from a branch را انتخاب کنید.
-3. Branch را روی \`main\` و Folder را روی \`/(root)\` قرار دهید و Save کنید.
-4. پس از پایان انتشار، سایت پروژه در نشانی \`https://mehrdaddjavadi.github.io/atra/\` در دسترس خواهد بود.
+3. Branch را روی `main` و Folder را روی `/(root)` قرار دهید و Save کنید.
+4. پس از پایان انتشار، سایت پروژه در نشانی `https://mehrdaddjavadi.github.io/atra/` در دسترس خواهد بود.
 
 ## اتصال دامنه اختصاصی در آینده
-هنوز فایل CNAME در مخزن قرار نگرفته است؛ زیرا ثبت دامنه و تأیید مالکیت DNS باید تکمیل شود. پس از تأیید نهایی \`atrasec.ir\`:
+هنوز فایل CNAME در مخزن قرار نگرفته است؛ زیرا ثبت دامنه و تأیید مالکیت DNS باید تکمیل شود. پس از تأیید نهایی `atrasec.ir`:
 1. مالکیت دامنه را در GitHub Settings → Pages با رکورد TXT تأیید کنید.
 2. دامنه را در بخش Custom domain مخزن ثبت کنید.
 3. رکوردهای DNS را در ClouDNS طبق مستندات رسمی GitHub Pages تنظیم کنید.
 4. پس از شناسایی DNS، گزینه Enforce HTTPS را فعال کنید.
-5. سپس فایل \`CNAME\` با محتوای \`atrasec.ir\` را در ریشه مخزن قرار دهید، اگر GitHub آن را خودکار ایجاد نکرده باشد.
+5. سپس فایل `CNAME` با محتوای `atrasec.ir` را در ریشه مخزن قرار دهید، اگر GitHub آن را خودکار ایجاد نکرده باشد.
 
 ## نکات محتوا
 - لینک دانلود عمداً تا زمان انتشار رسمی فعال نشده است.
