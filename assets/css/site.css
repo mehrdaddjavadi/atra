@@ -1,5 +1,5 @@
 
-@font-face{font-family:Vazirmatn;src:url('../fonts/vazirmatn.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url('../fonts/vazirmatn.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
 @font-face{font-family:Inter;src:url('../fonts/inter.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
 :root{--bg:#07131f;--bg2:#091a29;--surface:#0e1d2d;--surface2:#12263a;--surface3:#173047;--line:rgba(160,176,198,.15);--line2:rgba(36,214,198,.28);--teal:#24d6c6;--teal2:#8af2e7;--amber:#f7a84a;--amber2:#ffd898;--text:#f3f7fd;--muted:#a0b0c6;--dim:#71849e;--good:#72e0b3;--max:1180px;--radius:24px;--shadow:0 24px 80px rgba(0,0,0,.28)}
 *{box-sizing:border-box}
@@ -238,7 +238,7 @@ details.faq p{color:var(--muted);font-size:.88rem;margin:0;padding:0 0 18px;line
 
 /* ATRA visual refresh — v1.1.0 */
 :root{--max:1240px;--radius:26px;--teal:#5ce6d5;--teal2:#a1fff1;--text:#f5f8fc;--muted:#aebed0}
-body{font-size:16px;line-height:1.95;letter-spacing:-.012em}
+body{font-size:16px;line-height:1.95;letter-spacing:-.012em;text-rendering:optimizeLegibility;font-optical-sizing:auto}
 body:before{background:radial-gradient(ellipse at 76% 4%,rgba(40,216,204,.14),transparent 34%),radial-gradient(ellipse at 10% 55%,rgba(76,110,255,.075),transparent 30%),linear-gradient(180deg,#071522 0%,#081725 58%,#07131f 100%)}
 .site-header{border-bottom-color:rgba(160,190,210,.08)}
 .header-inner{height:88px}
