@@ -1,4 +1,3 @@
-
 (() => {
   const header = document.querySelector('.site-header');
   const menuButton = document.querySelector('.menu-toggle');
@@ -23,6 +22,23 @@
         nav.classList.remove('open');
         menuButton.setAttribute('aria-expanded', 'false');
       }
+    });
+  }
+
+  // Subtle pointer parallax for the hero visual; disabled for touch and reduced-motion users.
+  const scene = document.querySelector('.security-scene');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (scene && !reduceMotion && window.matchMedia('(pointer: fine)').matches) {
+    scene.addEventListener('pointermove', event => {
+      const rect = scene.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - .5;
+      const y = (event.clientY - rect.top) / rect.height - .5;
+      const core = scene.querySelector('.scene-core');
+      if (core) core.style.transform = `translate(${x * 8}px,${y * 8}px)`;
+    });
+    scene.addEventListener('pointerleave', () => {
+      const core = scene.querySelector('.scene-core');
+      if (core) core.style.transform = 'translateY(4px)';
     });
   }
 })();
