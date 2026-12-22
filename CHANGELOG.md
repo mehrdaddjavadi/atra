@@ -1,17 +1,22 @@
 # Changelog
 
-## [1.1.0] — 2026-12-22
+## [1.2.0] — 2026-12-22
 
 ### Changed
-- Reworked the homepage hero into an animated, interactive security visualization.
-- Refined the visual system, spacing, typography, color contrast, cards and responsive layouts.
-- Updated homepage positioning to communicate both digital and industrial security.
-- Improved page title and social preview metadata.
+- Rebuilt the homepage hero to replace the compressed CSS console artwork.
+- Added an original cinematic, optimized WebP hero image.
+- Reworked the RTL desktop and mobile composition, calls to action, and capability shortcuts.
+- Added subtle image lighting, restrained motion, and reduced-motion support.
+- Removed simulated status labels and dense floating UI fragments from the hero.
 
 ### Technical
-- Kept the site static and self-hosted; no external JavaScript, analytics or font CDN added.
-- Added reduced-motion support and pointer-based parallax only for fine-pointer devices.
-- Preserved all existing pages and the original ATRA logo.
+- Kept the site static and self-hosted; no external JavaScript, analytics, or font CDN added.
+- Preserved the existing pages, product wording, and original ATRA brand mark.
+- Kept capability descriptions aligned with the current product scope.
+
+## [1.1.0] — 2026-12-22
+
+- Initial visual refresh and animated homepage hero.
 
 ## [1.0.0] — 2026-12-22
 

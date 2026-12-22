@@ -24,21 +24,19 @@
       }
     });
   }
-
-  // Subtle pointer parallax for the hero visual; disabled for touch and reduced-motion users.
-  const scene = document.querySelector('.security-scene');
+  const visual = document.querySelector('.hero-v12-visual');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (scene && !reduceMotion && window.matchMedia('(pointer: fine)').matches) {
-    scene.addEventListener('pointermove', event => {
-      const rect = scene.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width - .5;
-      const y = (event.clientY - rect.top) / rect.height - .5;
-      const core = scene.querySelector('.scene-core');
-      if (core) core.style.transform = `translate(${x * 8}px,${y * 8}px)`;
-    });
-    scene.addEventListener('pointerleave', () => {
-      const core = scene.querySelector('.scene-core');
-      if (core) core.style.transform = 'translateY(4px)';
-    });
+  if (visual && !reduceMotion && window.matchMedia('(pointer: fine)').matches) {
+    visual.addEventListener('pointermove', event => {
+      const rect = visual.getBoundingClientRect();
+      const x = Math.round(((event.clientX - rect.left) / rect.width) * 100);
+      const y = Math.round(((event.clientY - rect.top) / rect.height) * 100);
+      visual.style.setProperty('--spot-x', x + '%');
+      visual.style.setProperty('--spot-y', y + '%');
+    }, { passive: true });
+    visual.addEventListener('pointerleave', () => {
+      visual.style.setProperty('--spot-x', '50%');
+      visual.style.setProperty('--spot-y', '50%');
+    }, { passive: true });
   }
 })();
