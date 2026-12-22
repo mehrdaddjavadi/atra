@@ -1,3 +1,4 @@
+
 (() => {
   const header = document.querySelector('.site-header');
   const menuButton = document.querySelector('.menu-toggle');
@@ -23,20 +24,5 @@
         menuButton.setAttribute('aria-expanded', 'false');
       }
     });
-  }
-  const visual = document.querySelector('.hero-v12-visual');
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (visual && !reduceMotion && window.matchMedia('(pointer: fine)').matches) {
-    visual.addEventListener('pointermove', event => {
-      const rect = visual.getBoundingClientRect();
-      const x = Math.round(((event.clientX - rect.left) / rect.width) * 100);
-      const y = Math.round(((event.clientY - rect.top) / rect.height) * 100);
-      visual.style.setProperty('--spot-x', x + '%');
-      visual.style.setProperty('--spot-y', y + '%');
-    }, { passive: true });
-    visual.addEventListener('pointerleave', () => {
-      visual.style.setProperty('--spot-x', '50%');
-      visual.style.setProperty('--spot-y', '50%');
-    }, { passive: true });
   }
 })();
